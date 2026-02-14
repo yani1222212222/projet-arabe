@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>سفير السلام - Peace Ambassador</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --peace-sky: #f0f9ff;
+        --peace-sage: #f0fdf4;
+        --peace-cream: #fffbeb;
+        --peace-gold: #c5a059;
+        --peace-ink: #334155;
+      }
+      body {
+        font-family: 'Tajawal', sans-serif;
+        background-color: var(--peace-cream);
+        color: var(--peace-ink);
+        background-image: url("https://www.transparenttextures.com/patterns/natural-paper.png");
+      }
+      h1, h2, h3, .manuscript-font {
+        font-family: 'Amiri', serif;
+      }
+      .peace-gradient {
+        background: linear-gradient(135deg, var(--peace-cream) 0%, var(--peace-sky) 100%);
+      }
+      .nature-pattern {
+        background-image: url("https://www.transparenttextures.com/patterns/leaf.png");
+        opacity: 0.4;
+      }
+      .manuscript-border {
+        border: 4px double var(--peace-gold);
+        position: relative;
+        background-color: rgba(255, 255, 255, 0.5);
+        backdrop-filter: blur(4px);
+      }
+      .gold-glow {
+        box-shadow: 0 0 20px rgba(197, 160, 89, 0.2);
+      }
+      .narration-pulse {
+        animation: pulse 1.5s infinite;
+      }
+      @keyframes pulse {
+        0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 160, 89, 0.4); }
+        70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(197, 160, 89, 0); }
+        100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(197, 160, 89, 0); }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
